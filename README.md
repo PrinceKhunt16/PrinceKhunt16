@@ -1,16 +1,15 @@
-## Hi there 👋
+# HI 👋, I'M PRINCE KHUNT
 
-<!--
-**PrinceKhunt16/PrinceKhunt16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI ENGINEER FROM INDIA 🇮🇳
 
-Here are some ideas to get you started:
+- 🖥️ AVAILABLE FOR FREELANCE WORK
+- 🚀 BUILDING AI/WEB APPLICATIONS
+- ✉️ OPEN TO COLLAB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### CONNECT WITH ME
+
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-khunt-linked-in/)
+
+[![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://princekhunt16.github.io/PortfolioWebsite/)
+
+[![EMAIL](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princekhunt04@gmail.com)
